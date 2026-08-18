@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085479848691",
+    "project_id": "shopnova-9e773",
+    "storage_bucket": "shopnova-9e773.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085479848691:android:95be2b98547a538fe90586",
+        "android_client_info": {
+          "package_name": "com.thomas.shopnova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcyT8mNLAbL_81mN3DTFxyrJwvbOcRjds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
